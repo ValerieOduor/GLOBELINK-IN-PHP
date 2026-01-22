@@ -1,0 +1,569 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    appearance: none;
+    border: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+  }
+  
+  html {
+    font-size: 14px;
+  }
+  
+  body {
+    width: 100vw;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.88rem;
+    background-color: aliceblue;
+    user-select: none;
+    overflow: auto;
+    
+  }
+  
+  .container {
+    display: grid;
+    width: 96%;
+    height: 100%;
+  
+    margin: 0 auto;
+    gap: 1.8rem;
+    grid-template-columns: 14rem auto;
+  }
+  
+  a {
+    color: darkblue;
+  }
+  
+  h1 {
+    font-weight: 800;
+    font-size: 1.8rem;
+  }
+  
+  h2 {
+    font-size: 1.4rem;
+  }
+  
+  h3 {
+    font-size: 0.87rem;
+  }
+  
+  h4 {
+    font-size: 0.8rem;
+  }
+  
+  h5 {
+    font-size: 0.77rem;
+  }
+  
+  small {
+    font-size: 0.7rem;
+  }
+  
+  .text_muted {
+    color: #363949;
+  }
+  
+  p {
+    color: #677483;
+  }
+  
+  b {
+    color: #363946;
+  }
+  
+  .primary {
+    color: #363946;
+  }
+  
+  .danger {
+    color: darkblue;
+  }
+  
+  .success {
+    color: #111e88;
+  }
+  
+  .warning {
+    color: red;
+  }
+  
+  aside {
+    height: 100vh;
+  }
+  
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.8rem;
+  }
+  
+  .logo {
+    display: flex;
+    gap: 0.8rem;
+  }
+  
+  .close {
+    cursor: pointer;
+    visibility: hidden;
+  }
+  
+  
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 86vh;
+    position: relative;
+  }
+  
+  .aside h3 {
+    font-weight: 500;
+  }
+  
+  .sidebar a {
+    display: flex;
+    color: #7d8da1;
+    margin: 0.5rem 2rem;
+    gap: 1rem;
+    width: 100%;
+    align-items: center;
+    position: relative;
+    height: 3.7rem;
+    transition: all 300ms ease;
+  }
+  
+  .sidebar a span {
+    font-size: 1.6rem;
+    transition: all 300ms ease;
+  }
+  
+  .sidebar a:last-child {
+    margin-top: auto; /* Pushes "Logout" to the bottom */
+    margin-bottom: 0.8rem; /* Ensure it has space around it */
+  }
+  
+  .sidebar a.active {
+    background-color: rgba(132, 139, 200, 0.18);
+    color: #111e88;
+    margin-left: 0;
+  }
+  
+  .sidebar a.active:before {
+    content: '';
+    width: 6px;
+    height: 100%;
+    background-color: #111e88;
+  }
+  
+  .sidebar a.active span {
+    color: #111e88;
+    margin-left: calc(1rem - 3px);
+  }
+  
+  .sidebar a:hover {
+    color: #111e88;
+  }
+  
+  .sidebar a:hover span {
+    margin-left: 1rem;
+  }
+  
+  main {
+    margin-top: 1.4rem;
+  }
+
+/* Date Picker Styles */
+.date {
+    display: inline-block;
+    border-radius: 0.4rem;
+    margin-top: 1rem;
+    padding: 0.5rem 1.6rem;
+  }
+  
+  .date input[type='date'] {
+    background: white;
+    background: transparent;
+    color: #363946;
+    border-radius: 0.5rem; 
+    font-size: 1rem;
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0.1); 
+    transition: background-color 300ms ease; 
+  }
+  
+  .date input[type='date']:focus {
+    background-color: #f9f9f9;
+    border-color: #007bff; 
+    outline: none; /
+  }
+/* Dashboard Content Styles */
+.dashboard_content {
+  display: flex;
+  flex-direction: column; 
+  padding: 1rem;
+  border: 2px solid #ccc; 
+  border-radius: 1rem; 
+  background-color: #f9f9f9; 
+}
+
+.insights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem; 
+  margin-top: 2%;
+}
+.insights2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem; 
+    margin-top: 2%;
+  }
+
+
+.box {
+  background-color: white;
+  padding: 1.5rem; 
+  border-radius: 1rem; 
+  box-shadow: 0 0.5rem 1rem rgba(102, 89, 148, 0.2); 
+  transition: all 300ms ease;
+}
+
+.box:hover {
+  box-shadow: 0 1rem 2rem rgba(102, 89, 148, 0.4); 
+  transform: scale(1.05); 
+}
+
+.box span {
+  background: #111e88;
+  padding: 0.5rem;
+  border-radius: 50%;
+  font-size: 2rem;
+  color: white;
+}
+
+.box.in_transit span {
+  background-color: rgb(254, 127, 127);
+}
+
+.box.orders span {
+  background-color: rgb(0, 217, 255);
+}
+
+.box.delivered span {
+  background-color: rgb(24, 86, 5);
+}
+.insights2 .in_transit span {
+    background-color: rgb(255, 98, 0);
+  }
+  
+  .insights2.box.orders span {
+    background-color: rgb(106, 0, 255);
+  }
+  
+  .insights2.box.delivered span {
+    background-color: rgb(255, 0, 111);
+  }
+
+.box .middle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.box h3 {
+  margin: 1rem 0 0.6rem;
+  font-size: 1rem;
+}
+
+.box small {
+  margin: 1.6rem;
+  display: block;
+}
+
+.order_content {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.order_content .toggle_bar {
+    display: flex;
+    margin-bottom: 1rem;
+    position: relative;
+  }
+  
+  .toggle_buttons {
+    display: flex;
+    gap: 0.5rem; 
+  }
+  
+  .toggle_btn {
+    background-color: rgb(255, 255, 255);
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    color: black;
+    cursor: pointer;
+    border: 0.1rem solid darkblue;
+    transition: background-color 300ms ease, color 300ms ease, transform 300ms ease;
+    position: relative;
+  }
+  
+  .toggle_btn.active {
+    background-color: #111e88;
+    color: white;
+    border: 1px solid #111e88;
+    transform: scale(1.05);
+  }
+  
+  .toggle_btn:not(.active):hover {
+    background-color: darkblue;
+    color: white;
+  }
+  
+  
+  
+  .search_bar {
+    border: none;
+    background: transparent;
+  }
+  
+  .search_bar input:hover {
+    box-shadow: 0 1rem 2rem rgba(102, 89, 148, 0.4);
+  }
+  
+  .search_bar input {
+    width: 35vw;
+    height: 3rem;
+    border: 1px solid #ddd;
+    border-radius: 0.5rem;
+    margin-left: 20rem;
+    font-size: 1rem;
+    color: #363946;
+    transition: border-color 300ms ease, box-shadow 300ms ease;
+    background-color: white;
+  }
+  
+  .search_bar input:focus {
+    border-color: #111e88;
+    box-shadow: 0 0 0 3px rgba(17, 30, 136, 0.2);
+    outline: none;
+  }
+  .order_content {
+    display: none;
+  }
+  
+  .order_content table {
+    width: 100%;
+    align-items: center;
+    border-collapse: collapse;
+    transition: all 300ms ease;
+    overflow: auto;
+    box-shadow: 0 1rem 1rem rgb(102, 89, 148);
+    height: 50vh;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 1rem;
+  }
+  .order_content table:hover{
+    box-shadow: none;
+
+  }
+  .order_content table thead {
+    background-color: #fafafa;
+  }
+  
+  .order_content table th, .order_content table td {
+    padding: 0.7rem;
+    transition: all 300ms ease;
+  }
+  
+  .order_content table tbody tr:hover td {
+    background-color: rgba(102, 89, 148, 0.1);
+    color: #111e88;
+    border: #888;
+  }
+  
+  .order_content table th {
+    font-weight: bold;
+    color: #111e88;
+  }
+  
+  .order_content table tbody td {
+    color: #677483;
+    text-align: center;
+  }
+  
+  .order_content table tbody tr:last-child td {
+    border: none;
+  }
+  
+  .order_content table tbody tr {
+    align-items: center;
+  }
+
+
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.create_order_content {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  width: 90%;
+  height:100vh;
+  margin-left: 2%;
+  border-radius: 1rem;
+  background-color:transparent;
+}
+
+.create_order_content:hover {
+  box-shadow: 0 1rem 2rem rgba(102, 89, 148, 0.4);
+  transform: scale(1.05);
+}
+
+.create_order_content form {
+  display: flex;
+  flex-direction: column;
+  height: 70vh;
+}
+.create_order_content form input,
+.create_order_contentform select,
+.create_order_content form textarea {
+  margin: 0.8rem 0;
+  padding: 0.7rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+}
+
+.create_order_content form input:focus,
+.create_order_content  form select:focus,
+.create_order_content  form textarea:focus {
+  border-color: #111e88;
+  box-shadow: 0 0 0 3px rgba(17, 30, 136, 0.2);
+  outline: none;
+}
+
+.create_order_content  form button {
+  padding: 0.8rem;
+  border-radius: 0.5rem;
+  border: none;
+  color: darkblue;
+  border: 1px solid darkblue;
+  background-color: transparent;
+  font-size: 1rem;
+  width:10rem;
+  align-self: center;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 300ms ease, transform 300ms ease;
+}
+
+.create_order_content  form button:hover {
+  background-color: darkblue;
+  color:white;
+  transform: scale(1.05);
+}
+.create_order_content .form-group label {
+  font-size: 1rem;
+  font-weight: 500;
+  font-size: 1rem;
+  align-self: center; /* Center label vertically */
+}
+
+
+
+
+
+  /* User Content Section Styles */
+.user_content{
+    display: none;
+}
+  .user_content table {
+    width: 100%;
+    align-items: center;
+    border-collapse: collapse;
+    transition: all 300ms ease;
+    box-shadow: 0 1rem 1rem rgb(102, 89, 148);
+    height: 50vh;
+    margin-top: 1rem;
+    border-radius: 1rem;
+  }
+  
+  .user_content table thead {
+    background-color: #fafafa;
+  }
+  
+  .user_content table th, .user_content table td {
+    padding: 0.8rem;
+    border-bottom: 1px solid rgba(132, 139, 200, 0.18);
+    transition: all 300ms ease;
+  }
+  
+  .user_content table tbody tr:hover td {
+    background-color: rgba(102, 89, 148, 0.1);
+    color: #111e88;
+  }
+  
+  .user_content table th {
+    font-weight: bold;
+    color: #111e88;
+  }
+  
+  .user_content table tbody td {
+    color: #677483;
+    text-align: center;
+  }
+  
+  .user_content table tbody tr:last-child td {
+    border: none;
+  }
+  
+  .user_content table tbody tr {
+    align-items: center;
+  }
+  
+  .action_btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    transition: color 300ms ease, transform 300ms ease;
+  }
+  
+  .delete_btn {
+    color: #e74c3c;
+    font-size: 1.25rem;
+  }
+  
+  .delete_btn:hover {
+    color: #c0392b;
+    transform: scale(1.1);
+  }
+  ::-webkit-scrollbar {
+    width: 2px; /* Width of the scrollbar */
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: transparent; /* Color of the scrollbar thumb */
+    border-radius: 4px; /* Roundness of the scrollbar thumb */
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555; /* Color of the scrollbar thumb when hovered */
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: transparent; /* Background color of the track */
+
+  }
+
+  
